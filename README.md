@@ -1,1 +1,0 @@
-# Convolusi-Paralel
